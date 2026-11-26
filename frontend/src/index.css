@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f8f5fc;
+    color: #27232f;
+  }
+}
+
+.leaflet-container {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  z-index: 1;
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(233, 75, 145, 0.55);
+  }
+  70% {
+    transform: scale(1);
+    box-shadow: 0 0 0 18px rgba(233, 75, 145, 0);
+  }
+  100% {
+    transform: scale(0.95);
+    box-shadow: 0 0 0 0 rgba(233, 75, 145, 0);
+  }
+}
+
+.sos-pulse {
+  animation: pulseRing 2.2s infinite;
+}
